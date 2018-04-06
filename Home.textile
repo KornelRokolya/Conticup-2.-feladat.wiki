@@ -1,0 +1,4 @@
+Welcome to the Conticup-2.-feladat wiki!
+
+Csak leszedtem MSDN-ről a TcpClient példaprogramát és kicsit átírkáltam.
+Használjátok egészséggel.
